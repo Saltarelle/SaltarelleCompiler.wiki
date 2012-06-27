@@ -20,4 +20,14 @@ If you try to compile it, you will get a lot of errors complaining about predefi
 
 `Install-Package Saltarelle.Runtime`
 
-This will add a reference to the Saltarelle custom mscorlib to your project. It works immediately, but due to a Visual Studio bug you need to unload and reload the project before the reference is visible in the UI.
+This will add a reference to the Saltarelle custom mscorlib to your project. It works immediately, but due to a Visual Studio bug you need to unload and reload the project before the reference is visible in the UI. If you try to compile it now you will have a lot fewer errors, all of them concerning things that don't exist in the Saltarelle runtime (namespaces System.Text and System.Linq, and perhaps a few assembly attributes). Remove everything it complains about and compile. If you now go to the output folder (bin\Debug), you should see a file called ScriptProject.js. This is your compiled script, take a look at it!
+
+So now we can compile our project, but we can't yet communicate with the outside world (aside from using 'dynamic' everywhere, but if we wanted to do that we would just write the script directly). To enable that we need to install the import library for the browser object model (in the package manager):
+
+`Install-Package Saltarelle.Web`
+
+and since jQuery is great we want that, too:
+
+`Install-Package Saltarelle.jQuery`
+
+Now we have everything we need to start compiling to script. (and, yes, the dependencies are set up correctly so in the future you need just install the jQuery package, which will install everything else).
