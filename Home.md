@@ -1,1 +1,1 @@
-Welcome to the SaltarelleCompiler wiki!
+* [Getting Started]
