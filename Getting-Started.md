@@ -26,7 +26,7 @@ So now we can compile our project, but we can't yet communicate with the outside
 
 `Install-Package Saltarelle.Web`
 
-and since jQuery is great we want that, too:
+and since only fools write dynamic web sites without jQuery, we want that, too:
 
 `Install-Package Saltarelle.jQuery`
 
