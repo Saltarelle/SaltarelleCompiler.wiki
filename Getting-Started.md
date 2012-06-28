@@ -38,21 +38,21 @@ So, now that we can make it compile, we should be able to make it do something. 
 
 So, delete everything from Class1.cs and paste in this instead:
 
-`
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using jQueryApi;
 
-namespace ScriptProject {
-	public class Class1 {
-		void Run() {
-			jQuery.Select("#main h2").Click(evt => jQuery.Select("#main p").FadeToggle());
-		}
+	using System;
+	using System.Collections.Generic;
+	using System.Linq;
+	using jQueryApi;
 
-		static Class1() {
-			jQuery.OnDocumentReady(() => new Class1().Run());
+	namespace ScriptProject {
+		public class Class1 {
+			void Run() {
+				jQuery.Select("#main h2").Click(evt => jQuery.Select("#main p").FadeToggle());
+			}
+
+			static Class1() {
+				jQuery.OnDocumentReady(() => new Class1().Run());
+			}
 		}
 	}
-}
 `
