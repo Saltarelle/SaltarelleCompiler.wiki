@@ -55,4 +55,22 @@ So, delete everything from Class1.cs and paste in this instead:
 			}
 		}
 	}
-`
+
+After doing this, spend some time in the editor and hit Ctrl+space and all other shortcuts you love to use. They all work! (the only thing that doesn't, unfortunately, is that ReSharper 6 complains about all built-in types; they have promised that this is fixed in R#7).
+
+Now we want the script to be usable from the web application, so set up a post-build task (in the ScriptProject project):
+
+	copy "$(TargetDir)$(TargetName).js" "$(SolutionDir)\WebProject\Scripts"
+
+If you feel really ambitious, you can also set up a project dependency so the WebProject depends on the ScriptProject, which will ensure that the file is always up to date.
+
+Now it is time to turn to the web application. First, we need to include the runtime library, which we find at $(SolutionDir)\packages\Saltarelle.Runtime.x.y.z. It has both debug and release versions, for now we'll use the debug version so copy mscorlib.debug.dll to the Scripts folder in your web application project. While you're at it, also include ScriptProject.js in the project.
+
+Now go to Views\Shared\_Layout.cshtml and insert these script includes:
+
+    <script src="@Url.Content("~/Scripts/mscorlib.debug.js")" type="text/javascript"></script>
+    <script src="@Url.Content("~/Scripts/ScriptProject.js")" type="text/javascript"></script>
+
+Run the application, click the header and watch the text below it fade in and out.
+
+Congratulations, you have just compiled your first C# to JavaScript!
