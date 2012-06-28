@@ -41,7 +41,6 @@ So, delete everything from Class1.cs and paste in this instead:
 
 	using System;
 	using System.Collections.Generic;
-	using System.Linq;
 	using jQueryApi;
 
 	namespace ScriptProject {
