@@ -39,7 +39,6 @@ So, now that we can make it compile, we should be able to make it do something. 
 So, delete everything from Class1.cs and paste in this instead:
 
 `
-
 using System;
 using System.Collections.Generic;
 using System.Linq;
