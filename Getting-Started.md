@@ -31,3 +31,29 @@ and since only fools write dynamic web sites without jQuery, we want that, too:
 `Install-Package Saltarelle.jQuery`
 
 Now we have everything we need to start compiling to script. (and, yes, the dependencies are set up correctly so in the future you need just install the jQuery package, which will install everything else).
+
+## Making it actually do something
+
+So, now that we can make it compile, we should be able to make it do something. This example will be very stupid and 100 times easier to to by just writing the script directly in the page, but this is just a getting started guide.
+
+So, delete everything from Class1.cs and paste in this instead:
+
+`
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using jQueryApi;
+
+namespace ScriptProject {
+	public class Class1 {
+		void Run() {
+			jQuery.Select("#main h2").Click(evt => jQuery.Select("#main p").FadeToggle());
+		}
+
+		static Class1() {
+			jQuery.OnDocumentReady(() => new Class1().Run());
+		}
+	}
+}
+`
