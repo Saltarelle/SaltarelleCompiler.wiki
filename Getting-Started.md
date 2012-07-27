@@ -1,5 +1,5 @@
 &lt;Preliminary><br>
-Until the project is officially released, you have to create your own NuGet feed that contains the Saltarelle packages. To do this, follow the build instructions in the readme, and then add the build output directory as a package source (Tools / Options / Package Manager / Package Sources).<br>
+Until the project is officially released, you have to create your own NuGet feed that contains the Saltarelle packages. To do this, follow the build instructions in the readme, or download the packages from http://teamcity.codebetter.com/viewLog.html?buildId=lastSuccessful&buildTypeId=bt720&tab=artifacts and then add the directory containing the .nupkg files as a package source (Tools / Options / Package Manager / Package Sources).<br>
 &lt;/Preliminary>
 
 This getting started guide assumes that you have Visual Studio 2010, NuGet and Asp.net MVC 3 installed.
