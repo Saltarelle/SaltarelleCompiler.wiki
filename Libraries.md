@@ -9,6 +9,7 @@ Frameworks and UI:
 * [Knockout](https://github.com/erik-kallen/SaltarelleKnockout)
 * [ReactJS](https://github.com/nippur72/Saltarelle.ReactJs)
 * [PagerJS](https://github.com/nippur72/Saltarelle.PagerJs)
+* [Acute](https://github.com/mjrichardson/acute)
 
 Server:
 * [NodeJS](https://github.com/erik-kallen/SaltarelleNodeJS)
