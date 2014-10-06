@@ -1,13 +1,14 @@
 ## Libraries for the Saltarelle compiler
 Utils:
 * [JQuery](https://github.com/erik-kallen/SaltarelleJQuery)
-* [JQueryUI](https://github.com/erik-kallen/SaltarelleJQueryUI)
 * [Linq](https://github.com/erik-kallen/SaltarelleLinq)
 
-Frameworks:
+Frameworks and UI:
+* [JQueryUI](https://github.com/erik-kallen/SaltarelleJQueryUI)
 * [AngularJS](https://github.com/nippur72/Saltarelle.AngularJS)
 * [Knockout](https://github.com/erik-kallen/SaltarelleKnockout)
 * [ReactJS](https://github.com/nippur72/Saltarelle.ReactJs)
+* [PagerJS](https://github.com/nippur72/Saltarelle.PagerJs)
 
 Server:
 * [NodeJS](https://github.com/erik-kallen/SaltarelleNodeJS)
