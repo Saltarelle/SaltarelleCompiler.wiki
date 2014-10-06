@@ -1,0 +1,21 @@
+## Libraries for the Saltarelle compiler
+Utils:
+* [JQuery](https://github.com/erik-kallen/SaltarelleJQuery)
+* [JQueryUI](https://github.com/erik-kallen/SaltarelleJQueryUI)
+* [Linq](https://github.com/erik-kallen/SaltarelleLinq)
+
+Frameworks:
+* [AngularJS](https://github.com/nippur72/Saltarelle.AngularJS)
+* [Knockout](https://github.com/erik-kallen/SaltarelleKnockout)
+* [ReactJS](https://github.com/nippur72/Saltarelle.ReactJs)
+
+Server:
+* [NodeJS](https://github.com/erik-kallen/SaltarelleNodeJS)
+
+Networking:
+* [SignalR](https://github.com/nippur72/Saltarelle.SignalR)
+
+Unit testing:
+* [QUnit](https://github.com/erik-kallen/SaltarelleQUnit)
+* [Jasmine](https://github.com/nippur72/Saltarelle.Jasmine)
+
