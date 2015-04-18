@@ -11,6 +11,7 @@ Frameworks and UI:
 * [ReactJS](https://github.com/nippur72/Saltarelle.ReactJs)
 * [PagerJS](https://github.com/nippur72/Saltarelle.PagerJs)
 * [Acute](https://github.com/mjrichardson/acute)
+* [PolymerJS](https://github.com/nippur72/Saltarelle.Polymer)
 
 Server:
 * [NodeJS](https://github.com/erik-kallen/SaltarelleNodeJS)
