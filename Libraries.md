@@ -3,6 +3,7 @@ Utils:
 * [JQuery](https://github.com/erik-kallen/SaltarelleJQuery)
 * [Linq](https://github.com/erik-kallen/SaltarelleLinq)
 * [Firebug](https://github.com/nippur72/Saltarelle.Firebug)
+* [Q](https://github.com/nippur72/Saltarelle.Q)
 
 Frameworks and UI:
 * [JQueryUI](https://github.com/erik-kallen/SaltarelleJQueryUI)
